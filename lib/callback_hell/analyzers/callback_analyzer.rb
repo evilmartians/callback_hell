@@ -18,6 +18,10 @@ module CallbackHell
           ActiveRecord::Encryption::EncryptableRecord
       ].compact.freeze
 
+      def self.rails_paths
+        @rails_paths ||= RAILS_GEMS.map { |name| Gem::Specification.find_by_name(name).full_gem_path }
+      end
+
       def initialize(callback, model, defining_class)
         @callback = callback
         @model = model
@@ -147,7 +151,7 @@ module CallbackHell
       end
 
       def rails_paths
-        @rails_paths ||= RAILS_GEMS.map { |name| Gem::Specification.find_by_name(name).full_gem_path }
+        self.class.rails_paths
       end
 
       def rails_module?(mod)
