@@ -1,5 +1,9 @@
 # Change log
 
+## master
+
+- Look up the Rails gem paths once instead of once per callback. ([@kwent][])
+
 ## 0.2.1
 
 - Proper support for Rails 7.0 and its lack of `normalizes` (https://github.com/evilmartians/callback_hell/issues/1) ([@yaroslav][])
@@ -20,5 +24,6 @@
 
 - Initial version. See `README.md` for details. ([@yaroslav][])
 
+[@kwent]: https://github.com/kwent
 [@palkan]: https://github.com/palkan
 [@yaroslav]: https://github.com/yaroslav
