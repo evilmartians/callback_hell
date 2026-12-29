@@ -19,6 +19,7 @@ begin
   Combustion.initialize!(:active_record, :active_model) do
     config.logger = Logger.new(nil)
     config.log_level = :fatal
+    config.action_dispatch.show_exceptions = :none
   end
 rescue => e
   # Fail fast if application couldn't be loaded
