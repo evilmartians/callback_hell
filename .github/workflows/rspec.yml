@@ -28,6 +28,8 @@ jobs:
             gemfile: "gemfiles/rails8.gemfile"
           - ruby: "4.0"
             gemfile: "gemfiles/railsmaster.gemfile"
+          - ruby: "4.1"
+            gemfile: "gemfiles/railsmaster.gemfile"
     steps:
       - uses: actions/checkout@v6
       - uses: ruby/setup-ruby@v1
