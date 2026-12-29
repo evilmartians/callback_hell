@@ -1,6 +1,6 @@
 # Change log
 
-## master
+## 0.2.2
 
 - Look up the Rails gem paths once instead of once per callback. ([@kwent][])
 
